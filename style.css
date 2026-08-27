@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 40px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.logo {
+    font-size: 24px;
+    color: black;
+}
+
+
+.texto-azul {
+    color: blue;
+}
+
+.menu-desktop {
+    margin-left: auto;
+    margin-right: 32px;
+    display: flex;
+
+}
+
+.menu-desktop a {
+    text-decoration: none;
+    color: #555;
+    margin-left: 32px;
+    font-size: 16px;
+
+
+}
+
+.menu-mobile-icone {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 40px;
+    gap: 40px;
+}
+
+.hero-texto {
+    flex: 1;
+}
+
+.hero-texto h1 {
+    font-size: 40px;
+    color: #111;
+    margin-bottom: 16px;
+    line-height: 1.2;
+}
+
+.hero-texto p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 32px;
+    line-height: 1.5;
+}
+
+
+.btn-azul {
+    display: inline-block;
+    background-color: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+
+.hero-imagem {
+    flex: 1;
+    background-color: #dbeafe;
+    color: #1e40af;
+    height: 300px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.servicos {
+    padding: 60px 40px;
+    text-align: center; 
+    background-color: #fafafa; 
+}
+
+.servicos h2 {
+    font-size: 28px;
+    color: #111;
+    margin-bottom: 40px; 
+}
+
+
+.grid-servicos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 24px; 
+    max-width: 1000px;
+    margin: 0 auto; 
+}
+
+
+.cartao {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0; 
+    border-radius: 12px;
+    padding: 24px;
+    text-align: left; }
+
+.cartao h3 {
+    font-size: 18px;
+    color: #111;
+    margin-bottom: 8px;
+}
+
+.cartao p {
+    font-size: 14px;
+    color: #666;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .cabecalho {
+        padding: 16px 20px;
+    }
+
+    .menu-desktop {
+        display: none;
+    }
+
+    .menu-mobile-icone {
+        display: block;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .hero-texto h1 {
+        font-size: 28px;
+    }
+
+    .hero-imagem {
+        width: 100%;
+        height: 300px;
+        
+    }
+
+     .servicos {
+        padding: 40px 20px;
+    }
+
+    .grid-servicos {
+        grid-template-columns: 1fr; 
+    }
+
+}
